@@ -1,0 +1,9 @@
+{
+  "standard": "Agent Relay 6.3",
+  "source": "Agent-Relay-6.3-SPU-Win64(1).zip",
+  "rules": ["github_versioning","model_weights_or_local_rules","runnable_project","pure_html"],
+  "visual": ["single_primary_action","mobile_first_44px","dark_light_system","visible_recovery_feedback","no_cdn"],
+  "five_orders": {"17":{"tests":26,"special":"same-idempotency-key"},"20":{"tests":7,"special":"sRGB+CMYK+TrimBox/BleedBox+404/422"},"28":{"tests":9,"special":"real-reference+32x5+refresh-recovery"},"33":{"tests":5,"special":"two-clock+draft-edit-guard+private"},"34":{"tests":8,"special":"voice-fallback+negative-command+accessibility"}},
+  "evidence": {"cold_start":"专项回归/启动验证.json","regression":"专项回归/证据索引.json","patch":"026五单增量.patch"},
+  "field_pending":["手机扫码","NFC 实体卡","A2 实印/ICC","Narrator+麦克风","导师盲测"]
+}
