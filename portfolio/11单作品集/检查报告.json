@@ -1,0 +1,352 @@
+{
+  "projects": [
+    {
+      "project": "11",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 57237,
+          "sha256": "c7734d0a05b38601a5bacb28014b1f32a999a5bcbf4648542716dcae97a66900"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 67437,
+          "sha256": "eb9766062c52a00f970e33fbaa33711518cc2b8a0a518864e8d165be0f92e9d4"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 187509,
+          "sha256": "b45a0ebbd8f31b9cda86da9d04b8add2d933f63a05f0901014c8ce0de3b0eac0"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 208500,
+          "sha256": "e922e8a6236da7b12cad6cca436018c203155464b7fc89fa4699b5fca804fafd"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 194590,
+          "sha256": "3cee9abb4ed99bda7095de57b9755514024c6586e754de89f3c78759bcd28db1"
+        }
+      ]
+    },
+    {
+      "project": "12",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 63243,
+          "sha256": "471fcb87007b978ac7fec6462e6725e10002fcd0d023edc0e4c5b7638d0623ec"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 67145,
+          "sha256": "cce9d7436e1da85a4f8510e86c6bf0e73b2208ed158769e01a3d17d5cd0f240e"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 210822,
+          "sha256": "f1c6450626a2b5979f386cdf480adf2141a375683254f0cccdd0d914e0a43141"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 207884,
+          "sha256": "f747ed6ad364bd3de9f2075bb92711ff4d0243c1de838987cfced9dac1fbec65"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 249635,
+          "sha256": "8d25ea9aca55988d17a270f96f7baa42da99652212ac71e5328afa50dded6e9b"
+        }
+      ]
+    },
+    {
+      "project": "15",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 59761,
+          "sha256": "d13d9e2278804f4cfd99156e93fac6c23e14d3a34ef8ae83f4c4b20aed225e71"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 59913,
+          "sha256": "61e42b485b2683e433ef7bd5570d115b31dcdd4d7add9b4d1da808b0500d26d8"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 172428,
+          "sha256": "e531b9089ee301f5e858786144fa329b734f7dc6eee43c7daf72264dbb4922c1"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 706065,
+          "sha256": "8f2cbf379c3861bfe5f02675195e60dfd6af9119b74a64d13416437d70aef572"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 187433,
+          "sha256": "56525f3d890c4d919d7e4c4028c490410a03a9642e0986f4812b7c37c3426baa"
+        }
+      ]
+    },
+    {
+      "project": "17",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 57579,
+          "sha256": "9f42c1b00ad3d58f8db91483bee1525a882a11aea4853c3a39ee53851edcb4a7"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 59834,
+          "sha256": "fa56b0323b98334e10007f76847519adb48bc9980ed0fcfb34c856f2c72e242e"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 100175,
+          "sha256": "3bc18a35d862f731d0d13e01b1aa9a0a6a326f5d75ab833d38890202392f5e52"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 104328,
+          "sha256": "dcbac58dc5989f6d0a8a052c49827e2c53d7fc619f4cf17fb2c4f2213d62bbc7"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 137284,
+          "sha256": "bfbd9d558c711d7525eca695e8367c1144aed6dd47a235ac319cf043caa441da"
+        }
+      ]
+    },
+    {
+      "project": "19",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 60783,
+          "sha256": "03c0203170f1d1cf57ed2a9f81887749d0aef77497d266168c94d8a29a9f27ef"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 59296,
+          "sha256": "0b749f00c3f7803ce46301e2519a78b2ab1e084f73654381fd28b8e74ecd1274"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 154377,
+          "sha256": "7bf19092d02b29eb0f128712ed39c7d6d30b087778796e47db6dc07572efea9e"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 166917,
+          "sha256": "b497c34999744402e087d6a69a1afcea640282f652857e2462269eecd4a08443"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 156159,
+          "sha256": "793b4efe2df73fe525d2f4c0999a38e782684eddf8b9d720d0e96c7e2049c8f5"
+        }
+      ]
+    },
+    {
+      "project": "20",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 61056,
+          "sha256": "61c065b995ded9727669e8b499c4a4ed4b16424093eedf8aaebdb5d254eae442"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 69301,
+          "sha256": "d7748bf36c8cd052f6a9acdb4f0bafc70d8e5f13a96e368faefd4d7170c62308"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 687033,
+          "sha256": "631708f4d73e887a04f25dfe251bc0de354c6b4d00aa8f755bcd0eeb666cd589"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 312687,
+          "sha256": "90057c15ee851b80f84886518f7547fbd053dae9b840759b65ede3fe860f429e"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 1000465,
+          "sha256": "61c64d71ac910b1d2f8f0d37e646d99b4bc88e77a7579caefe54f7a0ad70f991"
+        }
+      ]
+    },
+    {
+      "project": "21",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 58297,
+          "sha256": "5615961903c588372f614616755a7451ea5b32d8279ee30b582cb1fc90d47ec9"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 63723,
+          "sha256": "fcbc26fe4f25f0482056e167c5435043f0848e427bc9e0905b23dd46648a0f32"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 166716,
+          "sha256": "24785e6f0c316341de13a3244e0ea8cec7d8dbda1b78cd0b3d9985e66f9877b6"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 187671,
+          "sha256": "769f8337872681cf1e768a1fc2331c2b799da93dda461398a95c14c2ff3d23bd"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 453104,
+          "sha256": "fc9701198cb705ddd51a8d0b94c643ac8e813d6a059245c6bc22f9e3265843be"
+        }
+      ]
+    },
+    {
+      "project": "28",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 56825,
+          "sha256": "6a450622ba525b554872669077344ed26bc661ac2909a27da6ce365412a5a38d"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 63243,
+          "sha256": "7eb3b106b00d6e3e625a9bc4d6273abd2e3a001d1e09e2b2414e04af07ce1430"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 349225,
+          "sha256": "6123fab4ea247a83cc5270572b0f273a51f0807a8d382ec269b20fd2511ff447"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 80260,
+          "sha256": "44a3252168fac2381b744ba584ceffab8d5e388ab3544b4bae76c844acc10a51"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 80795,
+          "sha256": "c9e0f48be3c0698f4b467aee26b514a283195a579ada38370095df381dc3be6c"
+        }
+      ]
+    },
+    {
+      "project": "32",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 57262,
+          "sha256": "1c7f0db0cd1c66cdc943a1fbd47232c0185e8561e03543a7dde70cf283dfe25f"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 67327,
+          "sha256": "2ae77d98aeda4b6ae4343b294e6c8e17a715e9d5785260cdf0b2cab39b7a48cc"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 202416,
+          "sha256": "d82b828e4641e7d3b15a0b957515a809bc0ec0d63a0e4e12ce53cb120cfde283"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 210863,
+          "sha256": "45d92258810ce1970f107d6ea77724946a97e949fe907684f62e083147cdd0f4"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 200421,
+          "sha256": "ba5227128893bb6f0df31338f47454c5b609a1d19a8fe6127104de3d2d6283c9"
+        }
+      ]
+    },
+    {
+      "project": "33",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 56374,
+          "sha256": "7ed3b48b28bc7aa69441b54a414f094ea0745e9b27cf93e2e1c4bddfb6289d80"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 62225,
+          "sha256": "aa30f6ffe018ccc104c4c77e172a3d2c07daa02edeb2d3a1fe936748f170493f"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 178063,
+          "sha256": "0f3b3448c8c564d2adf43607e776ad4bc47c44f4bcc9fd2d2a97ee7e6f058fbf"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 221298,
+          "sha256": "21d7292b98edc6924e9dabb2535b414d6e30f6cb23154b6ed66bcdab6a20c7b4"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 269908,
+          "sha256": "e9348cb888c420598ae90a272105bf9f53d19e374c11d10a40ebc6226f2db201"
+        }
+      ]
+    },
+    {
+      "project": "34",
+      "count": 5,
+      "files": [
+        {
+          "name": "01-架构图.png",
+          "bytes": 56470,
+          "sha256": "9639b0e8217f38948ee0f355861ba959b9cf10090d74b214cb1714d82e13f3cd"
+        },
+        {
+          "name": "02-艺术方向.png",
+          "bytes": 61160,
+          "sha256": "09258ca11587153db41e5e6f4deef39a0a1b73c234b0518b58bdd9bfcabea412"
+        },
+        {
+          "name": "03-前端操作.png",
+          "bytes": 166138,
+          "sha256": "5c5ee642c36f538f995ad68360bccb2ea26ef959c28985a3923cbf6a09202120"
+        },
+        {
+          "name": "04-后端状态.png",
+          "bytes": 157621,
+          "sha256": "38cb710a26b5b77a6934ac79d88f2c19304f8e9d4d102bab96fc4117f67077c4"
+        },
+        {
+          "name": "05-关键交互.png",
+          "bytes": 175122,
+          "sha256": "018c3803929b298eb4a0c45d4b010dff70fcf20cd0bcf0957016476b4925388d"
+        }
+      ]
+    }
+  ],
+  "total_images": 55,
+  "checks": [
+    "all PNG readable",
+    "five images per project",
+    "architecture and art cards 1600x1000",
+    "UI screenshots retained at original viewport size"
+  ]
+}

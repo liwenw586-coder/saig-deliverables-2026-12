@@ -13,3 +13,9 @@
 SHA-256：`2CA947A58A58D3FC68F2007D415B03E75BD89C6C5F4497BF4BCB76E34E3B19B5`
 
 Agent Relay 合同见 `docs/`。各项目 ZIP 均含启动脚本和源码。
+
+## 作品集入口
+
+- [11 单架构与艺术作品集](portfolio/11单作品集/README.md)
+- 每单 5 张图：架构、艺术方向、前端操作、后端状态、关键交互
+- 机器检查报告：`portfolio/11单作品集/检查报告.json`
